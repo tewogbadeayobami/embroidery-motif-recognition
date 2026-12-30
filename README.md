@@ -1,6 +1,6 @@
 # Nigerian embroidery motif recognition
 
-Code for the paper *Transfer learning for automated recognition of Nigerian embroidery motifs in digital textile heritage documentation* (Jimoh, Tewogbade, Ajayi, Adegoke-Elijah, and Bello).
+Code for the paper *Transfer learning for automated recognition of Nigerian embroidery motifs in digital textile heritage documentation* (Jimoh, Tewogbade, Ajayi and Adegoke-Elijah).
 
 The study classifies five named motifs (20u, Tinko, Dida, Coil, and Tita) from 1,313 garment images. It compares five ImageNet-pretrained networks with a custom CNN trained from scratch, using one leakage-controlled split and one training protocol.
 
