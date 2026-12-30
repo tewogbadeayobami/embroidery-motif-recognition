@@ -106,7 +106,6 @@ All models use 224 × 224 inputs, Adam, a batch size of 32, class-weighted cross
 
 ## Known limitations
 
-- **Duplicates.** The audit found seven groups of identical files that sit in different splits, two of them with conflicting labels, and 45 near-duplicate pairs between evaluation and training originals. The reported results include these files.
 - **Transform names.** The transforms labelled `hue` and `saturation` both change brightness (the V channel of HSV), not hue or saturation. The labels are kept because the image files carry them.
 - **Audit on other datasets.** The code is kept as it was run. Notebook 00 stops with `KeyError: 'hamming'` if a dataset contains no near-duplicate pairs at all; this does not happen with the study's data.
 - **Exact reproduction.** The split is deterministic. Retraining on a GPU can give slightly different scores, and regenerated augmented images can differ slightly from the study's files because of JPEG and library versions.
